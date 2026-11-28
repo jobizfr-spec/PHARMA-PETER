@@ -26,7 +26,7 @@ pour que les téléphones reçoivent la nouvelle version.
 
 ## Première utilisation
 Créer la pharmacie et l'administrateur (PIN), ajouter un produit
-(ex. `comprimé=1:0.05, plaquette=10:0.45, boîte=100:4`), faire une entrée de stock avec lot
+(ex. comprimé 100 FC, plaquette = 10 comprimés, boîte = 10 plaquettes), faire une entrée de stock avec lot
 et date d'expiration, puis vendre.
 
 ## Pas encore inclus
